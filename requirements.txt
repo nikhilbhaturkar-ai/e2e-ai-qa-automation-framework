@@ -1,0 +1,7 @@
+playwright
+openai
+asyncio
+beautifulsoup4
+fastapi
+uvicorn
+dotenv
