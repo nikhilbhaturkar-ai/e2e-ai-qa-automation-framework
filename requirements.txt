@@ -10,3 +10,4 @@ fastmcp
 langchain-mcp-adapters
 langchain
 langchain-openai
+langchain-ollama
