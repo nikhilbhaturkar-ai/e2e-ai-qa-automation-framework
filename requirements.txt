@@ -5,3 +5,8 @@ beautifulsoup4
 fastapi
 uvicorn
 dotenv
+mcp
+fastmcp
+langchain-mcp-adapters
+langchain
+langchain-openai

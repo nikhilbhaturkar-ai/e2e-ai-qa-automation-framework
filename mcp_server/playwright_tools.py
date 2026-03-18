@@ -1,26 +1,37 @@
+from langchain_mcp_adapters.client import MultiServerMCPClient
+from langchain_mcp_adapters.tools import load_mcp_tools
+import json
+
 class PlaywrightTools:
 
-    def __init__(self, page):
-        self.page = page
+    def __init__(self):
+        pass    
 
-    async def navigate(self, url):
-        await self.page.goto(url)
+    AVAILABLE_TOOLS_FILE = "available_tools.txt"
+    MCP_CONFIG_FILE = './mcp_server/mcp_config.json'
 
-    async def click(self, text):
-        await self.page.get_by_text(text).click()
+    async def initialize_tools(self,mcp_name,session):
+        # Session is initialized and ready to use
+        tools = await load_mcp_tools(session)
+        with open(self.AVAILABLE_TOOLS_FILE, "a") as f:
+            f.write(f"Tools for MCP server: {mcp_name}\n")
+            for tool in tools:
+                f.write(f"{tool.name}({', '.join(tool.args)}): {tool.description}\n")
 
-    async def fill(self, label, value):
-        await self.page.get_by_label(label).fill(value)
+        # A method to read all available tools from available_tools.txt and create a string to pass in prompt
+        with open(self.AVAILABLE_TOOLS_FILE, "r") as f:
+            tools_list = f.read()
+        return tools_list
+        
+    async def get_playwright_client(self):
+        with open(self.MCP_CONFIG_FILE, 'r') as f:
+            mcp_config = json.load(f)
+        mcp_client=MultiServerMCPClient(mcp_config,tool_name_prefix=True)
+        tools=[]
+        for mcp_name in mcp_config:
+            async with mcp_client.session(mcp_name) as session:
+                new_tools = await self.initialize_tools(mcp_name,session)
+                tools.extend(new_tools)
+        return mcp_client,tools    
 
-    async def switch_frame(self, frame_selector):
-        self.frame = self.page.frame_locator(frame_selector)
-        return self.frame
-
-    async def verify_text(self, text):
-        return await self.page.get_by_text(text).is_visible()
     
-    async def login_bd(self):
-        frame = self.page.frame_locator("iframe")
-        await frame.get_by_placeholder("Username").fill("user")
-        await frame.get_by_placeholder("Password").fill("pass")
-        await frame.get_by_text("Login").click()

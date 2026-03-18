@@ -1,0 +1,136 @@
+Tools for MCP server: playwright
+browser_close(): Close the page
+browser_resize(width, height): Resize the browser window
+browser_console_messages(level, filename): Returns all console messages
+browser_handle_dialog(accept, promptText): Handle a dialog
+browser_evaluate(function, element, ref): Evaluate JavaScript expression on page or element
+browser_file_upload(paths): Upload one or multiple files
+browser_fill_form(fields): Fill multiple form fields
+browser_install(): Install the browser specified in the config. Call this if you get an error about the browser not being installed.
+browser_press_key(key): Press a key on the keyboard
+browser_type(element, ref, text, submit, slowly): Type text into editable element
+browser_navigate(url): Navigate to a URL
+browser_navigate_back(): Go back to the previous page in the history
+browser_network_requests(includeStatic, filename): Returns all network requests since loading the page
+browser_run_code(code): Run Playwright code snippet
+browser_take_screenshot(type, filename, element, ref, fullPage): Take a screenshot of the current page. You can't perform actions based on the screenshot, use browser_snapshot for actions.
+browser_snapshot(filename): Capture accessibility snapshot of the current page, this is better than screenshot
+browser_click(element, ref, doubleClick, button, modifiers): Perform click on a web page
+browser_drag(startElement, startRef, endElement, endRef): Perform drag and drop between two elements
+browser_hover(element, ref): Hover over element on page
+browser_select_option(element, ref, values): Select an option in a dropdown
+browser_tabs(action, index): List, create, close, or select a browser tab.
+browser_wait_for(time, text, textGone): Wait for text to appear or disappear or a specified time to pass
+Tools for MCP server: mymcp
+navigate_to_google_and_search(query): Navigate to google and perform a search.
+Args:
+    query: The search query string
+Returns:
+    Status message indicating navigation result
+search(query): Search using the provided query.
+Args:
+    query: The search query string
+Returns:
+    Search results
+Tools for MCP server: playwright
+browser_close(): Close the page
+browser_resize(width, height): Resize the browser window
+browser_console_messages(level, filename): Returns all console messages
+browser_handle_dialog(accept, promptText): Handle a dialog
+browser_evaluate(function, element, ref): Evaluate JavaScript expression on page or element
+browser_file_upload(paths): Upload one or multiple files
+browser_fill_form(fields): Fill multiple form fields
+browser_install(): Install the browser specified in the config. Call this if you get an error about the browser not being installed.
+browser_press_key(key): Press a key on the keyboard
+browser_type(element, ref, text, submit, slowly): Type text into editable element
+browser_navigate(url): Navigate to a URL
+browser_navigate_back(): Go back to the previous page in the history
+browser_network_requests(includeStatic, filename): Returns all network requests since loading the page
+browser_run_code(code): Run Playwright code snippet
+browser_take_screenshot(type, filename, element, ref, fullPage): Take a screenshot of the current page. You can't perform actions based on the screenshot, use browser_snapshot for actions.
+browser_snapshot(filename): Capture accessibility snapshot of the current page, this is better than screenshot
+browser_click(element, ref, doubleClick, button, modifiers): Perform click on a web page
+browser_drag(startElement, startRef, endElement, endRef): Perform drag and drop between two elements
+browser_hover(element, ref): Hover over element on page
+browser_select_option(element, ref, values): Select an option in a dropdown
+browser_tabs(action, index): List, create, close, or select a browser tab.
+browser_wait_for(time, text, textGone): Wait for text to appear or disappear or a specified time to pass
+Tools for MCP server: mymcp
+navigate_to_google_and_search(query): Navigate to google and perform a search.
+Args:
+    query: The search query string
+Returns:
+    Status message indicating navigation result
+search(query): Search using the provided query.
+Args:
+    query: The search query string
+Returns:
+    Search results
+Tools for MCP server: playwright
+browser_close(): Close the page
+browser_resize(width, height): Resize the browser window
+browser_console_messages(level, filename): Returns all console messages
+browser_handle_dialog(accept, promptText): Handle a dialog
+browser_evaluate(function, element, ref): Evaluate JavaScript expression on page or element
+browser_file_upload(paths): Upload one or multiple files
+browser_fill_form(fields): Fill multiple form fields
+browser_install(): Install the browser specified in the config. Call this if you get an error about the browser not being installed.
+browser_press_key(key): Press a key on the keyboard
+browser_type(element, ref, text, submit, slowly): Type text into editable element
+browser_navigate(url): Navigate to a URL
+browser_navigate_back(): Go back to the previous page in the history
+browser_network_requests(includeStatic, filename): Returns all network requests since loading the page
+browser_run_code(code): Run Playwright code snippet
+browser_take_screenshot(type, filename, element, ref, fullPage): Take a screenshot of the current page. You can't perform actions based on the screenshot, use browser_snapshot for actions.
+browser_snapshot(filename): Capture accessibility snapshot of the current page, this is better than screenshot
+browser_click(element, ref, doubleClick, button, modifiers): Perform click on a web page
+browser_drag(startElement, startRef, endElement, endRef): Perform drag and drop between two elements
+browser_hover(element, ref): Hover over element on page
+browser_select_option(element, ref, values): Select an option in a dropdown
+browser_tabs(action, index): List, create, close, or select a browser tab.
+browser_wait_for(time, text, textGone): Wait for text to appear or disappear or a specified time to pass
+Tools for MCP server: mymcp
+navigate_to_google_and_search(query): Navigate to google and perform a search.
+Args:
+    query: The search query string
+Returns:
+    Status message indicating navigation result
+search(query): Search using the provided query.
+Args:
+    query: The search query string
+Returns:
+    Search results
+Tools for MCP server: playwright
+browser_close(): Close the page
+browser_resize(width, height): Resize the browser window
+browser_console_messages(level, filename): Returns all console messages
+browser_handle_dialog(accept, promptText): Handle a dialog
+browser_evaluate(function, element, ref): Evaluate JavaScript expression on page or element
+browser_file_upload(paths): Upload one or multiple files
+browser_fill_form(fields): Fill multiple form fields
+browser_install(): Install the browser specified in the config. Call this if you get an error about the browser not being installed.
+browser_press_key(key): Press a key on the keyboard
+browser_type(element, ref, text, submit, slowly): Type text into editable element
+browser_navigate(url): Navigate to a URL
+browser_navigate_back(): Go back to the previous page in the history
+browser_network_requests(includeStatic, filename): Returns all network requests since loading the page
+browser_run_code(code): Run Playwright code snippet
+browser_take_screenshot(type, filename, element, ref, fullPage): Take a screenshot of the current page. You can't perform actions based on the screenshot, use browser_snapshot for actions.
+browser_snapshot(filename): Capture accessibility snapshot of the current page, this is better than screenshot
+browser_click(element, ref, doubleClick, button, modifiers): Perform click on a web page
+browser_drag(startElement, startRef, endElement, endRef): Perform drag and drop between two elements
+browser_hover(element, ref): Hover over element on page
+browser_select_option(element, ref, values): Select an option in a dropdown
+browser_tabs(action, index): List, create, close, or select a browser tab.
+browser_wait_for(time, text, textGone): Wait for text to appear or disappear or a specified time to pass
+Tools for MCP server: mymcp
+navigate_to_google_and_search(query): Navigate to google and perform a search.
+Args:
+    query: The search query string
+Returns:
+    Status message indicating navigation result
+search(query): Search using the provided query.
+Args:
+    query: The search query string
+Returns:
+    Search results

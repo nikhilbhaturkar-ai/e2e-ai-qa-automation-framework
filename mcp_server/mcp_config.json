@@ -1,0 +1,12 @@
+{
+    "playwright":{
+        "transport": "stdio",
+        "command":"npx",
+        "args":["@playwright/mcp@latest"]
+        },
+    "mymcp":{
+        "transport": "stdio",
+        "command":"python",
+        "args":["mcp_server/custom_mcp.py"]
+        }
+}
