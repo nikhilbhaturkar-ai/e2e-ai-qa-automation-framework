@@ -55,7 +55,7 @@ class AIAgent:
         try:
             # tools, sessions = await self.get_tools_for_mcp()
             with open(self.AVAILABLE_TOOLS_FILE, "r") as f:
-                tools_list = f.read()
+                tools_list = f.readlines()
 
             prompt = f"""You are a QA automation agent.
             Convert the scenario into tool calls.
@@ -65,12 +65,12 @@ class AIAgent:
             Scenario:{scenario}
             Return JSON list of tool calls along with MCP server name.
             Example response:
-            {"mcp_server": "playwright", 
+            {{"mcp_server": "playwright", 
              "tool_calls": 
             [
-             {"tool": "navigate", "args": {"url": "https://bd-app-url.com"}}
+             {{"tool": "navigate_to_google_and_search", "args": {{"query": ""}}}}
             ]
-            }
+            }}
             """
             # {{"tool_calls":[{{"tool":"navigate","args":{{"page":page,"url":"https://bd-app-url.com"}}}}]}}    
             response = azure_client.chat.completions.create(

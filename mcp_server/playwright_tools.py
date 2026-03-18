@@ -13,8 +13,8 @@ class PlaywrightTools:
     async def initialize_tools(self,mcp_name,session):
         # Session is initialized and ready to use
         tools = await load_mcp_tools(session)
-        with open(self.AVAILABLE_TOOLS_FILE, "a") as f:
-            f.write(f"Tools for MCP server: {mcp_name}\n")
+        with open(self.AVAILABLE_TOOLS_FILE, "w") as f:
+            f.write(f"MCP_Server: {mcp_name}\n")
             for tool in tools:
                 f.write(f"{tool.name}({', '.join(tool.args)}): {tool.description}\n")
 
